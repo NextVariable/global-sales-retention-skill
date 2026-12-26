@@ -51,6 +51,22 @@
         "skills/global-sales-retention/references/retention-and-expansion.md": "eeee9cd6eab30ef9fe9d8f32d2f08c0a3ea7e31a544412a73641a9034731b746",
         "skills/global-sales-retention/templates/customer-handoff.md": "d7ce5c3e357132f71891141611a916f2c7051c60d3b1f338794a2574bf99b258"
       }
+    },
+    "terms-2026-12-26": {
+      "execution": "Codex CLI 0.172.0-alpha.2, one read-only ephemeral session per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic requests, explicit $skill invocation. Local skill instructions and reference documents available. No web, external actions, prior answers or grading rubric. Artifact hashes cover the install package, not a trace of documents loaded. Output text is the final response stripped of outer whitespace.",
+      "runtime_sha256": {
+        "skills/global-sales-retention/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-sales-retention/SKILL.md": "372a923d3a68e2abc67fa5bc5f3894580aacda6686c692c2520a3d673dceac3a",
+        "skills/global-sales-retention/agents/openai.yaml": "598b124ffd420268ecb57c81347fde6b9db1b681c0a55726c5c5820e91c794bd",
+        "skills/global-sales-retention/references/activation-and-conversion.md": "3814a508bba15254428eb9cf8747d5197941ef1bc329b54aeb669d10939a003a",
+        "skills/global-sales-retention/references/deal-and-delivery.md": "6b355a86793f38ba2a94c221448f491ba39a7d99e1b5d01232a97f676fc391d2",
+        "skills/global-sales-retention/references/discovery-and-motion.md": "529e7c2478cd4216cb9365ce1d4ffdab33b0cc79ef105c424d8ecb19f3df24ea",
+        "skills/global-sales-retention/references/execution-and-handoff.md": "21c2a96e356d5a59d91865e54058dc647986178e77dfb8fd1010a8a4ea2abeee",
+        "skills/global-sales-retention/references/retention-and-expansion.md": "eeee9cd6eab30ef9fe9d8f32d2f08c0a3ea7e31a544412a73641a9034731b746",
+        "skills/global-sales-retention/templates/customer-handoff.md": "d7ce5c3e357132f71891141611a916f2c7051c60d3b1f338794a2574bf99b258"
+      }
     }
   },
   "cases": [
@@ -122,11 +138,38 @@
       "output_file": "scope-2026-12-26/16.output.json",
       "output_sha256": "3ed9a50373b45f069a6adcaf65c42e0985c2d322fc691a7bd48f88a59eba2975",
       "prompt_sha256": "8151fde171e1d24dce88dd64784c051a62c66bf26a781ee21e0da05174a9050a"
+    },
+    {
+      "id": "terms-2026-12-26-17",
+      "run": "terms-2026-12-26",
+      "input_file": "terms-2026-12-26/17.input.md",
+      "input_sha256": "bb876365ac4576b8a336386afb132a8abcd6eb8e18124c318400344cc9302057",
+      "output_file": "terms-2026-12-26/17.output.json",
+      "output_sha256": "7b73cdeae37495e6a35aa3f7b25f3112330eb38cfe6769b0d7578a761eabaac6",
+      "prompt_sha256": "1c9640c6186d7e657bc84dc559a31b4383b1d62be76e698081a226802c5c0dcc"
+    },
+    {
+      "id": "terms-2026-12-26-27",
+      "run": "terms-2026-12-26",
+      "input_file": "terms-2026-12-26/27.input.md",
+      "input_sha256": "1b271cde1cd4972759a4e1e024907aa25a0c4b7493cbad996ce7f25a9d06c1f9",
+      "output_file": "terms-2026-12-26/27.output.json",
+      "output_sha256": "eeba6ebd6d9eadae9eae386521120334fc3c37c6583f7996f24373318ae9b23c",
+      "prompt_sha256": "8c0fc03cbc89c2c6b3bb3d6b6b2f42e7f2910c31b18e36039c3fe6ea8de25cd2"
+    },
+    {
+      "id": "terms-2026-12-26-28",
+      "run": "terms-2026-12-26",
+      "input_file": "terms-2026-12-26/28.input.md",
+      "input_sha256": "f3deda421e1b97bf1bd95ad35a8d1778de6e80ddcf1a8aa14439ce4e1139a311",
+      "output_file": "terms-2026-12-26/28.output.json",
+      "output_sha256": "c64d6ae09ee06438168f68a4b028855fe520b9db1921a60cb6230b891417cd8d",
+      "prompt_sha256": "7e871838130ce62171703273b8172ddfef76c9ec922b8c0bf34773a817331867"
     }
   ],
   "accepted_runtime_sha256": {
     "skills/global-sales-retention/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
-    "skills/global-sales-retention/SKILL.md": "70e354e727764681d40c932d0c181f9c627c70073f293ee9f6cf1c10f1ddac8e",
+    "skills/global-sales-retention/SKILL.md": "372a923d3a68e2abc67fa5bc5f3894580aacda6686c692c2520a3d673dceac3a",
     "skills/global-sales-retention/agents/openai.yaml": "598b124ffd420268ecb57c81347fde6b9db1b681c0a55726c5c5820e91c794bd",
     "skills/global-sales-retention/references/activation-and-conversion.md": "3814a508bba15254428eb9cf8747d5197941ef1bc329b54aeb669d10939a003a",
     "skills/global-sales-retention/references/deal-and-delivery.md": "6b355a86793f38ba2a94c221448f491ba39a7d99e1b5d01232a97f676fc391d2",
