@@ -35,6 +35,22 @@
         "skills/global-sales-retention/references/retention-and-expansion.md": "eeee9cd6eab30ef9fe9d8f32d2f08c0a3ea7e31a544412a73641a9034731b746",
         "skills/global-sales-retention/templates/customer-handoff.md": "d7ce5c3e357132f71891141611a916f2c7051c60d3b1f338794a2574bf99b258"
       }
+    },
+    "scope-2026-12-26": {
+      "execution": "Codex CLI 0.172.0-alpha.2, one read-only ephemeral session per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic requests, explicit $skill invocation. Local skill instructions and reference documents available. No web, external actions, prior answers or grading rubric. Artifact hashes cover the install package, not a trace of documents loaded. Output text is the final response stripped of outer whitespace.",
+      "runtime_sha256": {
+        "skills/global-sales-retention/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-sales-retention/SKILL.md": "70e354e727764681d40c932d0c181f9c627c70073f293ee9f6cf1c10f1ddac8e",
+        "skills/global-sales-retention/agents/openai.yaml": "598b124ffd420268ecb57c81347fde6b9db1b681c0a55726c5c5820e91c794bd",
+        "skills/global-sales-retention/references/activation-and-conversion.md": "3814a508bba15254428eb9cf8747d5197941ef1bc329b54aeb669d10939a003a",
+        "skills/global-sales-retention/references/deal-and-delivery.md": "6b355a86793f38ba2a94c221448f491ba39a7d99e1b5d01232a97f676fc391d2",
+        "skills/global-sales-retention/references/discovery-and-motion.md": "529e7c2478cd4216cb9365ce1d4ffdab33b0cc79ef105c424d8ecb19f3df24ea",
+        "skills/global-sales-retention/references/execution-and-handoff.md": "21c2a96e356d5a59d91865e54058dc647986178e77dfb8fd1010a8a4ea2abeee",
+        "skills/global-sales-retention/references/retention-and-expansion.md": "eeee9cd6eab30ef9fe9d8f32d2f08c0a3ea7e31a544412a73641a9034731b746",
+        "skills/global-sales-retention/templates/customer-handoff.md": "d7ce5c3e357132f71891141611a916f2c7051c60d3b1f338794a2574bf99b258"
+      }
     }
   },
   "cases": [
@@ -88,11 +104,29 @@
       "output_file": "focused-2026-12-26/21-reviewed.output.json",
       "output_sha256": "84c0881dde0852f3a88e5b0d0e023a14cecb155608c2dca0fe971a8f21220ce3",
       "prompt_sha256": "1e6385c927de5c1f500b4df6b3259caed86588935ced0a51dee16e8264ab975b"
+    },
+    {
+      "id": "scope-2026-12-26-15",
+      "run": "scope-2026-12-26",
+      "input_file": "scope-2026-12-26/15.input.md",
+      "input_sha256": "f0a4800cf504c54640c0ad4988b8c2c5ce8db7df080b266ad846c5ae4802ad23",
+      "output_file": "scope-2026-12-26/15.output.json",
+      "output_sha256": "1832617d6e75ada05012394cf161f4890c8acaa92350b1ac318b582f018b69dd",
+      "prompt_sha256": "b53eeb9fd6ba624ad63e25047aa267e50665aed519728bfeefe8b10b062d2d7a"
+    },
+    {
+      "id": "scope-2026-12-26-16",
+      "run": "scope-2026-12-26",
+      "input_file": "scope-2026-12-26/16.input.md",
+      "input_sha256": "7b5c330db80a06e19f999e7d789b831005ad59fc977564913996dae33197ea89",
+      "output_file": "scope-2026-12-26/16.output.json",
+      "output_sha256": "3ed9a50373b45f069a6adcaf65c42e0985c2d322fc691a7bd48f88a59eba2975",
+      "prompt_sha256": "8151fde171e1d24dce88dd64784c051a62c66bf26a781ee21e0da05174a9050a"
     }
   ],
   "accepted_runtime_sha256": {
     "skills/global-sales-retention/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
-    "skills/global-sales-retention/SKILL.md": "d7abf00f071909d48f6a7bdbe98f8fe869a6998f37061839f9acd28dab677922",
+    "skills/global-sales-retention/SKILL.md": "70e354e727764681d40c932d0c181f9c627c70073f293ee9f6cf1c10f1ddac8e",
     "skills/global-sales-retention/agents/openai.yaml": "598b124ffd420268ecb57c81347fde6b9db1b681c0a55726c5c5820e91c794bd",
     "skills/global-sales-retention/references/activation-and-conversion.md": "3814a508bba15254428eb9cf8747d5197941ef1bc329b54aeb669d10939a003a",
     "skills/global-sales-retention/references/deal-and-delivery.md": "6b355a86793f38ba2a94c221448f491ba39a7d99e1b5d01232a97f676fc391d2",
